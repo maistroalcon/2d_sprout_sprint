@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #2c211b;
+    color: #f4ebd9;
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 12px;
+    color: #a3d977;
+    letter-spacing: 1px;
+}
+
+canvas {
+    background: linear-gradient( to bottom, #87ceeb 0%, #d4f1f9 100%);
+}
+
+.controls {
+    margin-top: 12px;
+    font-size: 0.95rem;
+    color: #d6c7b2;
+}
